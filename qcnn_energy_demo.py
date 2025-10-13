@@ -444,7 +444,7 @@ if __name__ == "__main__":
 
     # Optional PCA Truncation
     # n_components = 256
-    # descriptors = TrainingSet('PbMOF_BTC_MD').truncate_x(descriptors_all, n_components, skip_standardization=True)
+    # descriptors_all = TrainingSet('PbMOF_BTC_MD').truncate_x(descriptors_all, n_components, skip_standardization=True)
 
     # Experiment parameters
     N_TEST = 100
